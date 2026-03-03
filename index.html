@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BaliSocial - Social Media Management Agency</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#ffffff;
+    color:#1a1a1a;
+    line-height:1.6;
+}
+
+header{
+    position:fixed;
+    width:100%;
+    top:0;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 10%;
+    background:rgba(15,43,70,0.95);
+    color:white;
+    z-index:1000;
+}
+
+header h1{
+    font-size:20px;
+    font-weight:700;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    font-size:14px;
+}
+
+nav i{
+    margin-right:6px;
+}
+
+.hero{
+    background:linear-gradient(135deg,#0F2B46,#0E6B5C);
+    color:white;
+    text-align:center;
+    padding:170px 20px 120px;
+}
+
+.hero h2{
+    font-size:48px;
+    max-width:800px;
+    margin:auto;
+    margin-bottom:20px;
+}
+
+.hero p{
+    max-width:600px;
+    margin:auto;
+    margin-bottom:30px;
+    opacity:0.9;
+}
+
+.btn{
+    padding:14px 30px;
+    border-radius:30px;
+    border:none;
+    cursor:pointer;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.btn-primary{
+    background:#C6A75E;
+    color:white;
+}
+
+.btn-primary:hover{
+    opacity:0.85;
+}
+
+.section{
+    padding:100px 10%;
+    text-align:center;
+}
+
+.section h2{
+    margin-bottom:20px;
+    font-size:32px;
+}
+
+.cards{
+    display:flex;
+    gap:30px;
+    justify-content:center;
+    flex-wrap:wrap;
+    margin-top:40px;
+}
+
+.card{
+    flex:1;
+    min-width:280px;
+    max-width:320px;
+    background:white;
+    padding:40px 30px;
+    border-radius:16px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.05);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card i{
+    font-size:30px;
+    margin-bottom:15px;
+    color:#0E6B5C;
+}
+
+.problem{
+    background:#f8f9fb;
+}
+
+.benefit-list{
+    max-width:600px;
+    margin:auto;
+    margin-top:30px;
+    text-align:left;
+}
+
+.benefit-list li{
+    margin-bottom:10px;
+}
+
+.testimonial{
+    background:#f8f9fb;
+    padding:80px 20px;
+}
+
+.testimonial-box{
+    max-width:600px;
+    margin:auto;
+    background:white;
+    padding:40px;
+    border-radius:16px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.05);
+}
+
+.cta{
+    background:linear-gradient(135deg,#0E6B5C,#0F2B46);
+    color:white;
+    padding:100px 20px;
+    text-align:center;
+}
+
+footer{
+    background:#0F2B46;
+    color:white;
+    padding:40px 10%;
+    text-align:center;
+}
+
+footer i{
+    margin-right:6px;
+}
+
+.whatsapp{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:#25D366;
+    color:white;
+    padding:15px 22px;
+    border-radius:50px;
+    text-decoration:none;
+    font-weight:600;
+    box-shadow:0 5px 20px rgba(0,0,0,0.2);
+}
+
+.whatsapp i{
+    margin-right:6px;
+}
+
+@media(max-width:768px){
+    .hero h2{
+        font-size:32px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>BaliSocial</h1>
+    <nav>
+        <a href="#"><i class="fa-solid fa-house"></i>Home</a>
+        <a href="#"><i class="fa-solid fa-briefcase"></i>Layanan</a>
+        <a href="https://instagram.com/balisocial.id" target="_blank">
+            <i class="fa-brands fa-instagram"></i>Instagram
+        </a>
+        <a href="https://wa.me/6282216255060" target="_blank">
+            <i class="fa-brands fa-whatsapp"></i>WhatsApp
+        </a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Kami Handle Sosial Media Bisnis Anda. Anda Fokus Closing.</h2>
+    <p>Tingkatkan engagement, respon cepat DM customer, dan bangun brand profesional bersama BaliSocial.</p>
+    <a href="https://wa.me/6282216255060?text=Halo%20BaliSocial,%20saya%20ingin%20konsultasi%20tentang%20jasa%20social%20media" target="_blank">
+        <button class="btn btn-primary">Konsultasi Gratis</button>
+    </a>
+</section>
+
+<section class="section problem">
+    <h2>Sosial Media Sepi? DM Menumpuk?</h2>
+    <p>Kami bantu handle konten, admin DM, dan strategi growth secara profesional.</p>
+</section>
+
+<section class="section">
+    <h2>Layanan Kami</h2>
+    <div class="cards">
+        <div class="card">
+            <i class="fa-solid fa-pen-nib"></i>
+            <h3>Manajemen Konten</h3>
+            <p>Content planning, design feed profesional, dan caption engaging.</p>
+        </div>
+        <div class="card">
+            <i class="fa-solid fa-headset"></i>
+            <h3>Admin DM & CS</h3>
+            <p>Fast response, follow up, dan script closing profesional.</p>
+        </div>
+        <div class="card">
+            <i class="fa-solid fa-chart-line"></i>
+            <h3>Growth Strategy</h3>
+            <p>Optimasi profile, insight analysis, dan peningkatan engagement.</p>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <h2>Hasil yang Anda Dapatkan</h2>
+    <ul class="benefit-list">
+        <li>✔ Engagement meningkat</li>
+        <li>✔ Brand lebih profesional</li>
+        <li>✔ Customer lebih percaya</li>
+        <li>✔ Closing rate meningkat</li>
+    </ul>
+</section>
+
+<section class="testimonial">
+    <div class="testimonial-box">
+        <p>"Sejak pakai BaliSocial, engagement naik 2x dan DM lebih ter-handle."</p>
+        <strong>- Owner Fashion Brand</strong>
+    </div>
+</section>
+
+<section class="cta">
+    <h2>Siap Naik Level?</h2>
+    <p>Konsultasi gratis sekarang dan mulai tingkatkan performa sosial media bisnis Anda.</p>
+    <a href="https://wa.me/6282216255060?text=Halo%20BaliSocial,%20saya%20ingin%20konsultasi" target="_blank">
+        <button class="btn btn-primary">Hubungi Kami</button>
+    </a>
+</section>
+
+<footer>
+    <p><strong>BaliSocial</strong></p>
+    <p>Social Media Management Agency</p>
+    <p><i class="fa-brands fa-whatsapp"></i> 6282216255060</p>
+    <p><i class="fa-brands fa-instagram"></i> @balisocial.id</p>
+    <p>© 2026 BaliSocial.id | All Rights Reserved</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/6282216255060?text=Halo%20BaliSocial,%20saya%20ingin%20konsultasi" target="_blank">
+    <i class="fa-brands fa-whatsapp"></i>Chat WhatsApp
+</a>
+
+</body>
+</html>
